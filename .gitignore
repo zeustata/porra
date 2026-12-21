@@ -1,1 +1,16 @@
 node_modules/
+
+# Secretos, claves y configuración privada
+.env
+.env.local
+*.local
+keystore.properties
+*.jks
+*.keystore
+*.pem
+*.key
+*.vault
+AGENTS.md
+.agents/AGENTS.md
+.DS_Store
+Thumbs.db
